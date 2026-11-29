@@ -36,8 +36,9 @@ A growing collection of HTB machine walkthroughs, organized by difficulty and le
 
 | # | Machine | Difficulty | OS | Primary Focus | Writeup |
 |---|---|---|---|---|---|
-| 01 | Preignition | 🟢 Very Easy | Linux | Nmap, Web Enumeration, Gobuster, Authentication | [Read Writeup](./Preignition/README.md) |
-| 02 | Coming Soon | - | - | - | - |
+| 01 | Preignition | 🟢 Very Easy | Linux | Nmap, Web Enumeration, Gobuster, Authentication | [Read Writeup](./HTB_Preignition_Writeup.md) |
+| 02 | Explosion | 🟢 Very Easy | Windows | Nmap, xfreerdp, Remote Desktop, Exposed RDP service | [Read Writeup](./HTB_Explosion_Writeup.md) |
+| 03 | Coming Soon | - | - | - | - |
 
 > New machines and writeups will be added as the learning journey progresses.
 
