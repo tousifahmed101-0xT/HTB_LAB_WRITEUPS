@@ -97,29 +97,7 @@ Some of the tools used throughout the practical assessments include:
 
 <br>
 
-## Writeup Structure
 
-Each machine has its own directory containing the relevant documentation and supporting evidence.
-
-```text
-HTB-Machine-Writeups/
-│
-├── README.md
-│
-├── Preignition/
-│   ├── README.md
-│   └── screenshots/
-│
-├── Machine-02/
-│   ├── README.md
-│   └── screenshots/
-│
-├── Machine-03/
-│   ├── README.md
-│   └── screenshots/
-│
-└── LICENSE
-```
 
 ### What Each Writeup Contains
 
